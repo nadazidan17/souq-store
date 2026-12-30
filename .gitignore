@@ -1,0 +1,13 @@
+# dependencies (none required, kept for future use)
+/vendor/
+
+# local configuration
+.env
+config/config.local.php
+
+# logs and editor files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
